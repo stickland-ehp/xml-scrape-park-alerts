@@ -1,7 +1,7 @@
 {
   "summary": {
-    "alerts_count": 169,
-    "script_run_time": "2026-11-28 17:50:54"
+    "alerts_count": 167,
+    "script_run_time": "2026-11-29 18:21:01"
   },
   "alerts": [
     {
@@ -2702,24 +2702,6 @@
       ]
     },
     {
-      "title": "Pest animal control program involving ground shooting: St Bees Island, South Cumberland Islands National Park",
-      "alert_id": "27246",
-      "url": "https://parks.qld.gov.au/park-alerts/27246",
-      "description": "A feral animal control program involving ground shooting will be conducted at St Bees Island, South Cumberland Islands National Park from Monday 23rd November to Sunday 29th November 2026 (dates inclusive). Turtle Bay campground will be closed for the duration of the operation and a maritime exclusion zone around St Bees Island extends 200m seaward of the highwater mark. Access to St Bees Island will be closed for the entirety of the operation. All Vessels and visitors must remain well clear of the area.",
-      "details": "<p>A feral animal control program involving ground shooting will be conducted at St Bees Island, South Cumberland Islands National Park from Monday 23rd November to Sunday 29th November 2026 (dates inclusive). Turtle Bay campground will be closed for the duration of the operation and a maritime exclusion zone around St Bees Island extends 200m seaward of the highwater mark. Access to St Bees Island will be closed for the entirety of the operation. All Vessels and visitors must remain well clear of the area.</p> <p><a href=\"https://www.publications.qld.gov.au/dataset/6e59a733-a90d-4cdd-a242-fc315fbca6d1/resource/50638b44-dc34-4fd7-96a0-570fe1bc9f62/download/advice-feral-animal-control-st-bees-island.pdf\">Maritime Exclusion Zone - St Bees Island</a></p>",
-      "category": "Park or facility closure",
-      "start_date": "2026-11-19",
-      "start_effective_date": "2026-11-23",
-      "end_date": "2026-11-29",
-      "parks": [
-        {
-          "id": "151351",
-          "name": "South Cumberland Islands National Park",
-          "url": "https://parks.qld.gov.au/parks/south-cumberland-islands"
-        }
-      ]
-    },
-    {
       "title": "Pest Management Program for Hinchinbrook Island",
       "alert_id": "27247",
       "url": "https://parks.qld.gov.au/park-alerts/27247",
@@ -3267,24 +3249,6 @@
           "id": "149473",
           "name": "Capricornia Cays National Park",
           "url": "https://parks.qld.gov.au/parks/capricornia-cays"
-        }
-      ]
-    },
-    {
-      "title": "Organised event: Atherton Forest Mountain Bike Park",
-      "alert_id": "27282",
-      "url": "https://parks.qld.gov.au/park-alerts/27282",
-      "description": "An organised event will be taking place at Atherton Forest Mountain Bike Park on Saturday 28 and Sunday 29 November 2026.",
-      "details": "<p>An organised event will be taking place at Atherton Forest Mountain Bike Park on Saturday 28 and Sunday 29 November 2026.</p> <p>During this period all trails will remain open, however visitors are advised that there may be a higher than normal number of riders on the trails.&nbsp;</p>",
-      "category": "Announcement",
-      "start_date": "2026-11-25",
-      "start_effective_date": "2026-11-28",
-      "end_date": "2026-11-29",
-      "parks": [
-        {
-          "id": "148818",
-          "name": "Herberton Range National Park, Herberton Range Conservation Park, Herberton Range State Forest and Baldy Mountain Forest Reserve",
-          "url": "https://parks.qld.gov.au/parks/herberton-range"
         }
       ]
     },
