@@ -1,7 +1,7 @@
 {
   "summary": {
-    "alerts_count": 163,
-    "script_run_time": "2026-11-30 22:58:15"
+    "alerts_count": 161,
+    "script_run_time": "2026-12-02 07:19:50"
   },
   "alerts": [
     {
@@ -1157,11 +1157,11 @@
       "alert_id": "26647",
       "url": "https://parks.qld.gov.au/park-alerts/26647",
       "description": "Several tracks within Good Night Scrub National Park have been closed.",
-      "details": "<p>Several tracks within Good Night Scrub National Park have been closed.</p> <p>These include:</p> <p>- One Tree Hill Lookout</p> <p>- Pine Gully track</p> <p>- Bowden Crek track</p> <p>- Manderson No2 Track</p> <p>Please visit this park's page on the department's website for alternative nearby park attractions and experiences.</p> <p>Please observe all signage, barriers and directions from rangers and do not enter closed areas.</p>",
+      "details": "<p>Several tracks within Good Night Scrub National Park have been closed.</p> <p>These include:</p> <p>- One Tree Hill Lookout</p> <p>- Pine Gully track</p> <p>- Bowden Creek track</p> <p>- Manderson No2 Track</p> <p>Please visit this park's page on the department's website for alternative nearby park attractions and experiences.</p> <p>Please observe all signage, barriers and directions from rangers and do not enter closed areas.</p>",
       "category": "Park or facility closure",
-      "start_date": "2026-06-15",
+      "start_date": "2026-12-01",
       "start_effective_date": "2026-06-15",
-      "end_date": "2026-12-02",
+      "end_date": "2027-02-25",
       "parks": [
         {
           "id": "149437",
@@ -1680,29 +1680,6 @@
           "id": "327915",
           "name": "Great Barrier Reef Coast Marine Park",
           "url": ""
-        }
-      ]
-    },
-    {
-      "title": "Urgent Repairs for Lake Allom Facilities",
-      "alert_id": "27051",
-      "url": "https://parks.qld.gov.au/park-alerts/27051",
-      "description": "Due to a breakdown of mechanical equipment, repairs are underway for Lake Allom facilities on Kgari. Works are planned to run from 1 October with completion by 1 December, pending favourable weather conditions.",
-      "details": "<p>Due to a breakdown of mechanical equipment, repairs are underway for Lake Allom facilities on Kgari. Works are planned to run from 1 October with completion by 1 December, pending favourable weather conditions.</p> <p>The following facilities are temporarily closed until further notice:</p> <ul> <li>Toilet blocks</li> <li>Water taps</li> </ul> <p>For your safety, visitors should observe all signs, barriers and directions from rangers and contractors during the maintenance works as large machinery may be operating in the area.</p> <p>Thank you for your patience during these maintenance works.</p> <p>Check <a href=\"https://parks.qld.gov.au/park-alerts\">park alerts</a> regularly for updates on current park conditions.</p> <p>&nbsp;</p> <p><strong>Your safety is our concern, but your responsibility.</strong></p>",
-      "category": "Park or facility closure",
-      "start_date": "2026-10-29",
-      "start_effective_date": "2026-10-01",
-      "end_date": "2026-12-01",
-      "parks": [
-        {
-          "id": "148007",
-          "name": "K'gari, Great Sandy National Park",
-          "url": "https://parks.qld.gov.au/parks/kgari-fraser"
-        },
-        {
-          "id": "152843",
-          "name": "K'gari Great Walk",
-          "url": "https://parks.qld.gov.au/parks/great-walks-kgari-fraser"
         }
       ]
     },
@@ -2236,12 +2213,12 @@
       "title": "Planned works Sunday Creek Road",
       "alert_id": "27192",
       "url": "https://parks.qld.gov.au/park-alerts/27192",
-      "description": "Due to planned works on Sunday Creek Road, a minor detour is in place to allow continued access to Imbil State Forest, Charlie Moreland Camping area and Conondale National Park. The project works are planned from 3 November to 4 December, weather permitting.",
-      "details": "<p>Due to planned works on Sunday Creek Road, a minor detour is in place to allow continued access to Imbil State Forest, Charlie Moreland Camping area and Conondale National Park. The project works are planned from 3 November to 4 December, weather permitting.</p> <p>Please monitor <a href=\"https://parks.qld.gov.au/park-alerts\">park alerts</a> on the department&#39;s website for updated information.</p> <p>Facilities will reopen when construction is completed.</p> <p>For your safety please proceed with caution along all park access roads.</p> <p>For your safety please slow down and observe all directions and signs.</p>",
+      "description": "Due to planned works on Sunday Creek Road, a minor detour is in place to allow continued access to Imbil State Forest, Charlie Moreland Camping area and Conondale National Park. The project works are planned from 3 November to 24 December, weather permitting.",
+      "details": "<p>Due to planned works on Sunday Creek Road, a minor detour is in place to allow continued access to Imbil State Forest, Charlie Moreland Camping area and Conondale National Park. The project works are planned from 3 November to 24 December, weather permitting.</p> <p>Please monitor <a href=\"https://parks.qld.gov.au/park-alerts\">park alerts</a> on the department&#39;s website for updated information.</p> <p>Facilities will reopen when construction is completed.</p> <p>For your safety please proceed with caution along all park access roads.</p> <p>For your safety please slow down and observe all directions and signs.</p>",
       "category": "Announcement",
-      "start_date": "2026-11-03",
+      "start_date": "2026-12-01",
       "start_effective_date": "2026-11-03",
-      "end_date": "2026-12-04",
+      "end_date": "2026-12-24",
       "parks": [
         {
           "id": "148043",
@@ -2379,24 +2356,6 @@
       ]
     },
     {
-      "title": "Turtle Encounter bookings",
-      "alert_id": "27231",
-      "url": "https://parks.qld.gov.au/park-alerts/27231",
-      "description": "The Queensland National Parks booking system is currently deactivated, following a cyber security incident involving our third-party booking provider, Bookeasy. An update on the availability of the booking system will be provided on or before 5 December.",
-      "details": "<p>The Queensland National Parks booking system is currently deactivated, following a cyber security incident involving our third-party booking provider, Bookeasy. An update on the availability of the booking system will be provided on or before 5 December.</p> <p><strong>Mon Repos Turtle Centre and Turtle Encounter tours remain OPEN</strong></p> <p>While the booking system is unavailable you can purchase tickets as detailed below:</p> <ul> <li><strong>Turtle Encounter tours:</strong> <ul> <li>visit the Mon Repos Turtle Centre (MRTC) to purchase your ticket at the front counter</li> <li>tickets can be purchased at the MRTC <ul> <li>on the day&nbsp;of tour between 9am-2pm</li> <li>or from 6pm on the night&nbsp;of your tour</li> </ul> </li> <li>tickets are available for all dates in November 2026&nbsp;</li> </ul> </li> <li><strong>Turtle Tales day visits and day tours:</strong> <ul> <li>visit the Mon Repos Turtle Centre (MRTC) to purchase your ticket at the front counter</li> </ul> </li> </ul> <p><a href=\"https://parks.qld.gov.au/contactus/important-security-update#bookings\">More information about the booking system is available here</a>.</p> <p>We look forward to welcoming you to the Mon Repos Turtle Centre.</p> <p>&nbsp;</p> <p>Please monitor <a href=\"https://parks.qld.gov.au/park-alerts\">park alerts</a> on the department's website for updated information.</p>",
-      "category": "Announcement",
-      "start_date": "2026-11-26",
-      "start_effective_date": "2026-11-13",
-      "end_date": "2026-12-05",
-      "parks": [
-        {
-          "id": "148247",
-          "name": "Mon Repos Conservation Park",
-          "url": "https://parks.qld.gov.au/parks/mon-repos"
-        }
-      ]
-    },
-    {
       "title": "Temporary closure for aerial pest management activities: Annan River (Yuku Baja-Muliku) National Park and Resources Reserve",
       "alert_id": "27236",
       "url": "https://parks.qld.gov.au/park-alerts/27236",
@@ -2416,24 +2375,6 @@
           "id": "148372",
           "name": "Annan River (Yuku Baja-Muliku) National Park",
           "url": "https://parks.qld.gov.au/parks/annan-river"
-        }
-      ]
-    },
-    {
-      "title": "Planned burn for Warro National Park",
-      "alert_id": "27239",
-      "url": "https://parks.qld.gov.au/park-alerts/27239",
-      "description": "Queensland Parks and Wildlife Service (QPWS) will be conducting planned burns (weather permitting) from the 17th of November to the 1st of December 2026, as part of the fire management program for Warro National Park.",
-      "details": "<p>Queensland Parks and Wildlife Service (QPWS) will be conducting planned burns (weather permitting) from the 17th of November to the 1st of December 2026, as part of the fire management program for Warro National Park.</p> <p>Firefighters and machinery will be working along John Clifford Way. For your safety and the safety of firefighters, please slow down and observe all directions and signs.</p> <p>During the planned burn these areas are <strong>closed to public access:</strong></p> <ul> <li>Warro N.P</li> </ul> <p>Smoke may be seen in the vicinity of Gindoran, Kolonga Lowmead &amp; Mt Maria. Persons with respiratory or other health problems should seek medical advice on mitigating the effects of smoke inhalation.</p> <p>Facilities will reopen when conditions are considered safe.</p> <p>Stay up-to-date with <a href=\"https://www.fire.qld.gov.au/Current-Incidents\">Current bushfire warnings and incidents</a> from Queensland Fire Department (QFD).</p>",
-      "category": "Other",
-      "start_date": "2026-11-17",
-      "start_effective_date": "2026-11-17",
-      "end_date": "2026-12-01",
-      "parks": [
-        {
-          "id": "322737",
-          "name": "Warro National Park",
-          "url": ""
         }
       ]
     },
@@ -2518,12 +2459,12 @@
       "title": "Pest Management Program for Snapper Island - Hope Islands National Park",
       "alert_id": "27250",
       "url": "https://parks.qld.gov.au/park-alerts/27250",
-      "description": "Queensland Parks and Wildlife Service (QPWS) will be undertaking a pest control program on Snapper Island National Park to support ongoing conservation efforts and protect the islands unique natural values from 23rd November to 4th December.",
-      "details": "<p>Queensland Parks and Wildlife Service (QPWS) will be undertaking a pest control program on Snapper Island National Park to support ongoing conservation efforts and protect the islands unique natural values from 23rd November to 4th December.</p> <p>All control activities are conducted in accordance with Snapper Island pest management plan and help to protect native plants and wildlife from the harmful effects of introduced plants and animals.&nbsp;</p> <p>As a result, the entire National Park is temporarily closed for the duration of the pest management program.&nbsp;</p> <p>Please monitor <a href=\"https://parks.qld.gov.au/park-alerts\">park alerts</a> on the department's website for updated information.</p> <p>Please observe all signage, barriers and directions from rangers and do not enter closed areas.</p> <p>The park will reopen when conditions are considered safe.</p>",
+      "description": "Queensland Parks and Wildlife Service (QPWS) will be undertaking a pest control program on Snapper Island National Park to support ongoing conservation efforts and protect the islands unique natural values from 23rd November to 11th December.",
+      "details": "<p>Queensland Parks and Wildlife Service (QPWS) will be undertaking a pest control program on Snapper Island National Park to support ongoing conservation efforts and protect the islands unique natural values from 23rd November to 11th December.</p> <p>All control activities are conducted in accordance with Snapper Island pest management plan and help to protect native plants and wildlife from the harmful effects of introduced plants and animals.&nbsp;</p> <p>As a result, the entire National Park is temporarily closed for the duration of the pest management program.&nbsp;</p> <p>Please monitor <a href=\"https://parks.qld.gov.au/park-alerts\">park alerts</a> on the department's website for updated information.</p> <p>Please observe all signage, barriers and directions from rangers and do not enter closed areas.</p> <p>The park will reopen when conditions are considered safe.</p>",
       "category": "Park or facility closure",
-      "start_date": "2026-11-26",
+      "start_date": "2026-12-02",
       "start_effective_date": "2026-11-22",
-      "end_date": "2026-12-04",
+      "end_date": "2026-12-11",
       "parks": [
         {
           "id": "148368",
@@ -2583,42 +2524,6 @@
           "id": "150252",
           "name": "Mouth of Kolan River Conservation Park",
           "url": "https://parks.qld.gov.au/parks/mouth-of-kolan-river"
-        }
-      ]
-    },
-    {
-      "title": "Temporary closure of Summit walking track and remote camping",
-      "alert_id": "27255",
-      "url": "https://parks.qld.gov.au/park-alerts/27255",
-      "description": "The Mount Walsh Summit walking trail and surrounding area will be closed to the public while Queensland Parks and Wildlife Service carry out planned burning in the area immediately south of the Summit.",
-      "details": "<p>The Mount Walsh Summit walking trail and surrounding area will be closed to the public while Queensland Parks and Wildlife Service carry out planned burning in the area immediately south of the Summit.</p> <p>Burning commenced on 24/11/2026 and the closure will remain in place until fire activity has ceased and conditions are considered safe. Remote camping in Mt Walsh National Park will also be closed during this period.</p> <p>Recently burnt bushland may still pose hazards even once fire activity has stopped and visitors are advised not to enter recenlty burnt areas of the park, especially during times of strong wind and rainfall.&nbsp;</p> <p>Please continue to check Park Alerts regularly for updates and information about re-opening times.</p> <p>For further information, please contact the QPWS Maryborough Office on (07) 4121 7549.</p> <p>&nbsp;</p> <p>Facilities will reopen when conditions are considered safe.</p> <p>Please observe all signage, barriers and directions from rangers and do not enter closed areas.</p>",
-      "category": "Fire closure or access restriction",
-      "start_date": "2026-11-27",
-      "start_effective_date": "2026-11-20",
-      "end_date": "2026-12-01",
-      "parks": [
-        {
-          "id": "148488",
-          "name": "Mount Walsh National Park",
-          "url": "https://parks.qld.gov.au/parks/mount-walsh"
-        }
-      ]
-    },
-    {
-      "title": "Temporary closure of Woowoonga National Park walking trail",
-      "alert_id": "27256",
-      "url": "https://parks.qld.gov.au/park-alerts/27256",
-      "description": "The Mt Woowoonga and Mt Goonaneman walking trail and surrounding area will be closed to the public while Queensland Parks and Wildlife Service carry out planned burning in Woowoonga National Park.",
-      "details": "<p>The Mt Woowoonga and Mt Goonaneman walking trail and surrounding area will be closed to the public while Queensland Parks and Wildlife Service carry out planned burning in Woowoonga National Park.</p> <p>Burning commenced on 24/11/2026 and the closure will remain in place until fire activity has ceased and conditions are considered safe.&nbsp; Recently burnt areas of the park may still pose hazards even once fire activity has stopped and visitors are advised not to enter recently burnt bushland, especially during times of strong wind or rainfall.&nbsp;&nbsp;</p> <p>The aim of this burn is to maintain a healthy forest ecosystem and to reduce the threat of severe wildfires in periods of high fire danger.</p> <p>Smoke may be visible from within the town of Biggenden and nearby areas.</p> <p>Please continue to check Park Alerts regularly for updates and information about re-opening times.</p> <p>For further information, please contact the QPWS Maryborough Office on (07) 4121 7549.</p> <p>Please observe all signage, barriers and directions from rangers and do not enter closed areas.</p>",
-      "category": "Fire closure or access restriction",
-      "start_date": "2026-11-27",
-      "start_effective_date": "2026-11-20",
-      "end_date": "2026-12-01",
-      "parks": [
-        {
-          "id": "148227",
-          "name": "Woowoonga National Park",
-          "url": "https://parks.qld.gov.au/parks/woowoonga"
         }
       ]
     },
@@ -2692,24 +2597,6 @@
         {
           "id": "322931",
           "name": "Carbrook Wetlands Conservation Park 1",
-          "url": ""
-        }
-      ]
-    },
-    {
-      "title": "Planned burn operations: Mount Windsor National Park",
-      "alert_id": "27262",
-      "url": "https://parks.qld.gov.au/park-alerts/27262",
-      "description": "Queensland Parks and Wildlife Service (QPWS) will be conducting planned burns (weather permitting) from Wednesday 25 November to Tuesday 1 December 2026 within Mount Windsor National Park.",
-      "details": "<p>Queensland Parks and Wildlife Service (QPWS) will be conducting planned burns (weather permitting) from Wednesday 25 November to Tuesday 1 December 2026 within Mount Windsor National Park.</p> <p>Fire activity is expected to self-extinguish each evening; however, some fire may remain active and smoke visible for 2 to 3 days following ignition.</p> <p>QPWS will monitor fire activity until it is out.</p> <p>Visitors should monitor Park Alerts for the most up-to-date information.</p> <p>Stay up-to-date with <a href=\"https://www.fire.qld.gov.au/Current-Incidents\">Current bushfire warnings and incidents</a> from Queensland Fire Department (QFD).</p>",
-      "category": "Announcement",
-      "start_date": "2026-11-23",
-      "start_effective_date": "2026-11-25",
-      "end_date": "2026-12-01",
-      "parks": [
-        {
-          "id": "322776",
-          "name": "Mount Windsor National Park",
           "url": ""
         }
       ]
@@ -2951,12 +2838,12 @@
       "title": "Temporary closure : Lochern and Idalia National Parks",
       "alert_id": "27278",
       "url": "https://parks.qld.gov.au/park-alerts/27278",
-      "description": "Lochern and Idalia National Parks are temporarily closed due to wet conditions until Wednesday 2 December 2026 inclusive when conditions will be reviewed.",
-      "details": "<p>Lochern and Idalia National Parks are temporarily closed due to wet conditions until Wednesday 2 December 2026 inclusive when conditions will be reviewed.</p> <p>Please observe all signage, barriers and directions from rangers and do not enter closed areas.</p> <p>The park will reopen when conditions are considered safe.</p> <p>Please monitor <a href=\"https://parks.qld.gov.au/park-alerts\">park alerts</a> on the department's website for updated information.</p>",
+      "description": "Lochern and Idalia National Parks are temporarily closed due to wet conditions until Wednesday 9 December 2026 inclusive when conditions will be reviewed.",
+      "details": "<p>Lochern and Idalia National Parks are temporarily closed due to wet conditions until Wednesday 9 December 2026 inclusive when conditions will be reviewed.</p> <p>Please observe all signage, barriers and directions from rangers and do not enter closed areas.</p> <p>The park will reopen when conditions are considered safe.</p> <p>Please monitor <a href=\"https://parks.qld.gov.au/park-alerts\">park alerts</a> on the department's website for updated information.</p>",
       "category": "Park or facility closure",
-      "start_date": "2026-11-24",
+      "start_date": "2026-12-01",
       "start_effective_date": "2026-11-24",
-      "end_date": "2026-12-02",
+      "end_date": "2026-12-09",
       "parks": [
         {
           "id": "148251",
@@ -3098,24 +2985,6 @@
           "id": "148388",
           "name": "Joseph Banks Conservation Park",
           "url": "https://parks.qld.gov.au/parks/joseph-banks"
-        }
-      ]
-    },
-    {
-      "title": "Wet weather  Cedar Creek rock pools closed",
-      "alert_id": "27290",
-      "url": "https://parks.qld.gov.au/park-alerts/27290",
-      "description": "As a result of the wet weather, and in accordance with the Cedar Creek track closure policy, access is restricted, and some areas are closed until declared safe.",
-      "details": "<p>As a result of the wet weather, and in accordance with the Cedar Creek track closure policy, access is restricted, and some areas are closed until declared safe.</p> <p>QPWS Rangers are monitoring the situation.</p> <p>Closed areas:</p> <ul> <li>Cedar Creek Falls track to rock pools</li> <li>Cedar Creek rock pools</li> </ul> <p>The walking track and rock pools may also be closed after the rain eases to enable QPWS Rangers time to assess any damage resulting from the rain event.</p> <p>The walking track to the Cedar Creek Falls lookout remains open.</p> <p>Commercial tour operators and other permit or agreement holders are not permitted to enter closed areas.</p> <p>Please observe all signage, barriers and directions from rangers and do not enter closed areas.</p> <p>The park will reopen when conditions are considered safe.</p> <p>Please monitor <a href=\"https://parks.qld.gov.au/park-alerts\">park alerts</a> on the department's website for updated information.</p>",
-      "category": "Park or facility closure",
-      "start_date": "2026-11-27",
-      "start_effective_date": "2026-11-27",
-      "end_date": "2026-12-01",
-      "parks": [
-        {
-          "id": "148199",
-          "name": "Tamborine National Park",
-          "url": "https://parks.qld.gov.au/parks/tamborine"
         }
       ]
     },
@@ -3290,6 +3159,111 @@
           "id": "148468",
           "name": "Wooroonooran National Park",
           "url": "https://parks.qld.gov.au/parks/wooroonooran"
+        }
+      ]
+    },
+    {
+      "title": "Feral animal control program involving ground shooting: Hook Island, Whitsunday Islands National Park",
+      "alert_id": "27301",
+      "url": "https://parks.qld.gov.au/park-alerts/27301",
+      "description": "A feral animal control program involving ground shooting will be conducted at southern Hook Island, Whitsunday Islands National Park from Monday 14th December to Friday 18th December 2026 (dates inclusive). Curlew Beach campground will be closed for the duration of the operation and a maritime exclusion zone around southern Hook Island extends 200m seaward of the highwater mark. Access to the Ngaro Cultural Site, Nara Inlet will be closed between 8am and 3pm each day of the operation. Visitors may hear shooting on these dates and must remain well clear of the area.",
+      "details": "<p>A feral animal control program involving ground shooting will be conducted at southern Hook Island, Whitsunday Islands National Park from Monday 14th December to Friday 18th December 2026 (dates inclusive). Curlew Beach campground will be closed for the duration of the operation and a maritime exclusion zone around southern Hook Island extends 200m seaward of the highwater mark. Access to the Ngaro Cultural Site, Nara Inlet will be closed between 8am and 3pm each day of the operation. Visitors may hear shooting on these dates and must remain well clear of the area.</p>",
+      "category": "Park or facility closure",
+      "start_date": "2026-12-01",
+      "start_effective_date": "2026-12-14",
+      "end_date": "2026-12-18",
+      "parks": [
+        {
+          "id": "152875",
+          "name": "Whitsunday Ngaro Sea Trail",
+          "url": "https://parks.qld.gov.au/parks/whitsunday-ngaro-sea-trail"
+        },
+        {
+          "id": "149365",
+          "name": "Whitsunday national park islands",
+          "url": "https://parks.qld.gov.au/parks/parks-whitsundays"
+        },
+        {
+          "id": "149505",
+          "name": "Whitsunday Islands National Park",
+          "url": "https://parks.qld.gov.au/parks/whitsunday-islands"
+        }
+      ]
+    },
+    {
+      "title": "Planned works and helicopter operations at Gwongorella precinct including Purling Brook falls circuit",
+      "alert_id": "27303",
+      "url": "https://parks.qld.gov.au/park-alerts/27303",
+      "description": "Queensland Parks and Wildlife Service (QPWS) will be conducting helicopter operations for planned upgrades and maintenance at the Gwongorella precinct, including Purling Brook falls circuit from Wednesday, 2 December to Friday, 4 December 2026, inclusive, weather permitting.",
+      "details": "<p>Queensland Parks and Wildlife Service (QPWS) will be conducting helicopter operations for planned upgrades and maintenance at the Gwongorella precinct, including Purling Brook falls circuit from Wednesday, 2 December to Friday, 4 December 2026, inclusive, weather permitting.</p> <p>The following areas in Springbrook National Park are temporarily <strong>CLOSED </strong>for the duration of the upgrade/maintenance works (i.e. three days):</p> <ul> <li><strong>Gwongorella Picnic Area (FULL CLOSURE)</strong>&nbsp;- Including the car park, picnic and barbeque facilities.</li> <li><strong>Purling Brook Falls circuit walking track (FULL CLOSURE)</strong> - Including both the western and eastern lookout viewing platforms.</li> <li><strong>Warringa Pool track (FULL CLOSURE)</strong>&nbsp;- Including the section of Great Walk between Apple Tree Park and Warringa Pool.</li> <li><strong>Gold Coast Hinterland Great Walk (PARTIAL CLOSURE)</strong> - The closure only affects the Springbrook platueau&nbsp;section of the Great Walk&nbsp;between Apple Tree Park&nbsp;and the Settlement Camping Area.&nbsp;&nbsp;Great Walker&#39;s will need to find an alternative route -&nbsp;<em>please take extreme care if walking alongside public&nbsp;roads</em>.</li> </ul> <p>Commercial tour operators and other permit or agreement holders are not permitted to enter closed areas.</p> <p>Please observe all signage, barriers and directions from rangers and do not enter closed areas.</p> <p>Due to the changed conditions the visitor experience may be affected.</p> <p>Please visit this park's page on the department's website for alternative nearby park attractions and experiences.</p> <p>Facilities will reopen when construction is completed.</p> <p>Please monitor <a href=\"https://parks.qld.gov.au/park-alerts\">park alerts</a> on the department's website for updated information.</p>",
+      "category": "Park or facility closure",
+      "start_date": "2026-12-01",
+      "start_effective_date": "2026-12-02",
+      "end_date": "2026-12-04",
+      "parks": [
+        {
+          "id": "148516",
+          "name": "Springbrook National Park",
+          "url": "https://parks.qld.gov.au/parks/springbrook"
+        },
+        {
+          "id": "156492",
+          "name": "Gold Coast Hinterland Great Walk",
+          "url": "https://parks.qld.gov.au/parks/great-walks-gold-coast-hinterland"
+        }
+      ]
+    },
+    {
+      "title": "Temporary road closures due to maintenance works: Between Rollingstone and Toomulla Beach Road, Paluma Range National Park",
+      "alert_id": "27304",
+      "url": "https://parks.qld.gov.au/park-alerts/27304",
+      "description": "From Monday 7 December to Thursday 24 December 2026, road maintenance and flood repair works will be undertaken within the eastern most section of Paluma Range National Park (between Rollingstone and Toomulla Beach Road).",
+      "details": "<p>From Monday 7 December to Thursday 24 December 2026, road maintenance and flood repair works will be undertaken within the eastern most section of Paluma Range National Park (between Rollingstone and Toomulla Beach Road).</p> <p>During this period the following roads and firebreaks are closed:&nbsp;</p> <ul> <li>Beach Road</li> <li>Northern Boundary fire break</li> <li>Toomulla eastern beach access road.</li> </ul> <p>Contractors and machinery will be working along roads and tracks within the area.</p> <p>For your safety, do not enter the area during the closure period.</p>",
+      "category": "Park or facility closure",
+      "start_date": "2026-12-01",
+      "start_effective_date": "2026-12-07",
+      "end_date": "2026-12-24",
+      "parks": [
+        {
+          "id": "148452",
+          "name": "Paluma Range National Park",
+          "url": "https://parks.qld.gov.au/parks/paluma-range"
+        }
+      ]
+    },
+    {
+      "title": "Online bookings are now available.",
+      "alert_id": "27305",
+      "url": "https://parks.qld.gov.au/park-alerts/27305",
+      "description": "We are pleased to advise that the Queensland National Parks Booking Service has reopened.",
+      "details": "<p>We are pleased to advise that the Queensland National Parks Booking Service has reopened.</p> <p>All online bookings are now available following restoration on the afternoon of 1 December 2026.</p> <p>Once you have completed your booking you will then be&nbsp;able to self-manage your booking changes or cancellations, through the Manage my booking link on your confirmation email.</p> <p><a href=\"https://parks.qld.gov.au/contactus/important-security-update#bookings\" target=\"_blank\">More information about the booking system outage is available here</a>.</p> <p>Thank you for your patience whilst the booking system was unavailable.&nbsp;</p>",
+      "category": "Announcement",
+      "start_date": "2026-12-02",
+      "start_effective_date": "2026-12-02",
+      "end_date": "2026-12-09",
+      "parks": [
+        {
+          "id": "148247",
+          "name": "Mon Repos Conservation Park",
+          "url": "https://parks.qld.gov.au/parks/mon-repos"
+        }
+      ]
+    },
+    {
+      "title": "Planned burn Carnarvon Gorge - Carnarvon National Park",
+      "alert_id": "27306",
+      "url": "https://parks.qld.gov.au/park-alerts/27306",
+      "description": "No Closures - Planned burns to take place at Carnarvon Gorge",
+      "details": "<p>No Closures - Planned burns to take place at Carnarvon Gorge</p> <p>Small Scale burning operations planned to take place between 7th and 9th of December around the Visitor Centre. No new closures to walking tracks to take place during these operations at this stage.</p> <p>Please observe all signage, barriers and directions from rangers and do not enter closed areas.</p> <p>For your safety please slow down and observe all directions and signs.</p> <p>Please visit this park's page on the department's website for more park safety information.</p> <p>Please monitor <a href=\"https://parks.qld.gov.au/park-alerts\">park alerts</a> on the department's website for updated information.</p> <p>Stay up-to-date with <a href=\"https://www.fire.qld.gov.au/Current-Incidents\">Current bushfire warnings and incidents</a> from Queensland Fire Department (QFD).</p>",
+      "category": "Announcement",
+      "start_date": "2026-12-02",
+      "start_effective_date": "2026-12-07",
+      "end_date": "2026-12-09",
+      "parks": [
+        {
+          "id": "148864",
+          "name": "Carnarvon Gorge, Carnarvon National Park",
+          "url": "https://parks.qld.gov.au/parks/carnarvon-gorge"
         }
       ]
     }
