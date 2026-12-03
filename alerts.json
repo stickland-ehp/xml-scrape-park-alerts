@@ -1,7 +1,7 @@
 {
   "summary": {
     "alerts_count": 161,
-    "script_run_time": "2026-12-02 07:19:50"
+    "script_run_time": "2026-12-03 12:06:15"
   },
   "alerts": [
     {
@@ -510,24 +510,6 @@
       ]
     },
     {
-      "title": "Inskip Peninsula camping area boundary realignment and access changes following severe weather damage, combined with shoreline retrogression",
-      "alert_id": "25920",
-      "url": "https://parks.qld.gov.au/park-alerts/25920",
-      "description": "A combination of ex-Tropical Cyclone Alfred damage, storm surges, swell, and shoreline retrogression has eroded the eastern-facing beaches of Inskip Peninsula, and caused loss of sand, destabilisation of the dunes and loss of existing campground border fencing.",
-      "details": "<p>A combination of ex-Tropical Cyclone Alfred damage, storm surges, swell, and shoreline retrogression has eroded the eastern-facing beaches of Inskip Peninsula, and caused loss of sand, destabilisation of the dunes and loss of existing campground border fencing.</p> <p>A team of geotechnical erosion experts was engaged to investigate the impacts of cyclone events at the Inskip Peninsula Recreation Area and to provide technical advice regarding site safety. Based on the findings and recommendations from the geotechnical assessment, the camping area boundaries will be realigned to establish a 20-metre retrogression buffer<strong> </strong>zone landward of the current treeline.</p> <p>This boundary realignment is necessary due to ongoing coastal erosion, nearshore landslide risk, and damage sustained to existing infrastructure. The revised layout will enhance visitor safety by reducing exposure to unstable shoreline areas and future erosion hazards. The following changes apply:</p> <p><strong>M.V. SARAWAK:</strong></p> <ul> <li>Beachfront campsites and the former access track are no longer accessible, including the area known as &ldquo;Millionaire&rsquo;s Row&rdquo;.&nbsp;This location, previously favoured by campers for its open access to solar, firmer surface, and beach proximity, is now closed.</li> <li>Caravans are not suitable in the M.V. Sarawak camping area due to narrow access tracks and stands of cypress and oak trees.</li> <li>When entering M.V. Sarawak, follow all signage and take the first left access track.</li> <li>Do not proceed straight ahead&mdash;this route is now a dead end.</li> </ul> <p><strong>M.V. BEAGLE:</strong></p> <ul> <li>Beachfront campsites and the former beachfront access track are no longer accessible.</li> <li>Caravans are not suitable in the M.V. Beagle camping area due&nbsp;to narrow access tracks and soft sand.</li> <li>When entering M.V. Beagle, follow the signage and take the first left access track.</li> <li>Do not proceed straight ahead&mdash;this route is now a dead end.</li> </ul> <p><strong>M.V. NATONE:</strong></p> <ul> <li>The Natone entrance track and eastern low lying camping areas are no longger accessible. Entry and exit to Natone is now through the former exit.</li> <li>Caravans are not suitable in the M.V. Natone camping area due&nbsp;to narrow access tracks, soft sand and inability to turn around.</li> <li>Camping in Natone is suitable to smaller tents and high clearance 4WD only.&nbsp;</li> </ul> <p><strong>SS Dorrigo and Sarawak West remain the only Inskip camping areas suitable for caravans, requiring a high-clearance caravan towed by a high-clearance 4WD.</strong></p> <p>Observe all signage, barriers and directions from rangers, and do not enter closed areas.</p> <p>Apply for a camping permit refund online at&nbsp;<a href=\"http://www.qld.gov.au/camping\">www.qld.gov.au/camping</a>. Log into your account and cancel your booking to receive an automatic refund or request to change your booking to another camping area at Inskip.&nbsp;</p> <p>QPWS thanks you for your support and cooperation.</p>",
-      "category": "Park or facility closure",
-      "start_date": "2025-12-02",
-      "start_effective_date": "2025-11-10",
-      "end_date": "2026-12-02",
-      "parks": [
-        {
-          "id": "149409",
-          "name": "Inskip Peninsula Recreation Area",
-          "url": "https://parks.qld.gov.au/parks/inskip-peninsula"
-        }
-      ]
-    },
-    {
       "title": "Temporary closures: southern section of Koolmoon Creek track, including Elizabeth Grant Falls; and part of Cannabullen Creek track, including Carter Creek and Cochable Creek camping areasMisty Mountains wilderness tracks and Tully Gorge National Park",
       "alert_id": "25942",
       "url": "https://parks.qld.gov.au/park-alerts/25942",
@@ -971,15 +953,15 @@
       ]
     },
     {
-      "title": "Temporary walking track closure due to Kirrama Range Road closure: Society Flat rainforest walk, Kirrama National Park",
+      "title": "Temporary partial walking track closure: Society Flat rainforest walk, Kirrama National Park",
       "alert_id": "26451",
       "url": "https://parks.qld.gov.au/park-alerts/26451",
-      "description": "Society Flat rainforest walk, Kirrama National Park is temporarily closed from Monday 30 November to Wednesday 2 December (dates inclusive) due to Kirrama Range Road closure.",
-      "details": "<p>Society Flat rainforest walk, Kirrama National Park is temporarily closed from Monday 30 November to Wednesday 2 December (dates inclusive) due to Kirrama Range Road closure.</p> <p>After road works are completed, the eastern side of the Society Flat rainforest walk will remain closed until further notice, due to safety concerns with the pedestrian bridge.</p> <p>Please adhere to all safety signage and directions.</p>",
+      "description": "The eastern side of the Society Flat rainforest walk is temporarily closed until further notice, due to safety concerns with the pedestrian bridge.",
+      "details": "<p>The eastern side of the Society Flat rainforest walk is temporarily closed until further notice, due to safety concerns with the pedestrian bridge.</p> <p>Access remains open from the western side, however walking this track as a circuit is not possible. Visitors can walk approximately 600m along the track before returning via the same route.</p> <p>Please adhere to all safety signage and directions.</p> <p>For additional information please contact the Princess Hills ranger base on 07 4097 1448.</p>",
       "category": "Park or facility closure",
-      "start_date": "2026-11-23",
+      "start_date": "2026-12-03",
       "start_effective_date": "2026-04-24",
-      "end_date": "2026-12-03",
+      "end_date": "2026-12-31",
       "parks": [
         {
           "id": "148179",
@@ -2154,12 +2136,12 @@
       "title": "Temporary walking track closure: Rainforest circuit track, Mossman Gorge, Daintree National Park (CYPAL)",
       "alert_id": "27184",
       "url": "https://parks.qld.gov.au/park-alerts/27184",
-      "description": "The Rainforest circuit track at Mossman Gorge in Daintree National Park (CYPAL) will be closed from Monday 9 November to Tuesday 15 December 2026 to allow for planned walking track upgrades.",
-      "details": "<p>The Rainforest circuit track at Mossman Gorge in Daintree National Park (CYPAL) will be closed from Monday 9 November to Tuesday 15 December 2026 to allow for planned walking track upgrades.</p> <p>These works will improve the condition, safety and long-term sustainability of the walking track and enhance the visitor experience.</p> <p>Access to the following facilities will remain open during this period:</p> <ul> <li>Mossman Gorge day-use area</li> <li>Lower river track</li> <li>Baral Marrjanga boardwalk</li> <li>Rex Creek bridge track including swing bridge.</li> </ul> <p>For your safety, visitors are reminded to observe all closure signage and must not enter the closed area.</p> <p>Queensland Parks and Wildlife Service appreciates visitors&#39; patience and understanding while these important improvements are undertaken.</p> <p>Please monitor this park alert for the latest information before visiting, as the closure date may extended due to adverse weather or unforeseen construction delays.</p>",
+      "description": "The Rainforest circuit track at Mossman Gorge in Daintree National Park (CYPAL) will be closed from Monday 9 November 2026 to Friday 5 February 2027 to allow for planned walking track upgrades.",
+      "details": "<p>The Rainforest circuit track at Mossman Gorge in Daintree National Park (CYPAL) will be closed from Monday 9 November 2026 to Friday 5 February 2027 to allow for planned walking track upgrades.</p> <p>These works will improve the condition, safety and long-term sustainability of the walking track and enhance the visitor experience.</p> <p>Access to the following facilities will remain open during this period:</p> <ul> <li>Mossman Gorge day-use area</li> <li>Lower river track</li> <li>Baral Marrjanga boardwalk</li> <li>Rex Creek bridge track including swing bridge.</li> </ul> <p>For your safety, visitors are reminded to observe all closure signage and must not enter the closed area.</p> <p>Queensland Parks and Wildlife Service appreciates visitors&#39; patience and understanding while these important improvements are undertaken.</p> <p>Please monitor this park alert for the latest information before visiting, as the closure date may extended due to adverse weather or unforeseen construction delays.</p>",
       "category": "Park or facility closure",
-      "start_date": "2026-10-30",
+      "start_date": "2026-12-03",
       "start_effective_date": "2026-11-09",
-      "end_date": "2026-12-15",
+      "end_date": "2027-02-05",
       "parks": [
         {
           "id": "148131",
@@ -2298,24 +2280,6 @@
           "id": "156541",
           "name": "Wallaman Falls Section, Wet Tropics Great Walk",
           "url": "https://parks.qld.gov.au/parks/great-walks-wet-tropics-wallaman"
-        }
-      ]
-    },
-    {
-      "title": "Pest management control program : Conway Range Trail, Conway National Park",
-      "alert_id": "27225",
-      "url": "https://parks.qld.gov.au/park-alerts/27225",
-      "description": "Queensland Parks and Wildlife Service (QPWS) will be conducting a pest management control program at Conway Range Trail within Conway National Park from Tuesday 10 November 2026 to Wednesday 2 December 2026 (weather permitting) as part of the conservation management program for the park. All control activities are conducted in accordance with Conway National Park Pest management Plan and help to protect native plants and wildlife from the harmful effects of introduced plants and animals. Manufactured Feral Pig Baits will be in use.",
-      "details": "<p>Queensland Parks and Wildlife Service (QPWS) will be conducting a pest management control program at Conway Range Trail within Conway National Park from Tuesday 10 November 2026 to Wednesday 2 December 2026 (weather permitting) as part of the conservation management program for the park. All control activities are conducted in accordance with Conway National Park Pest management Plan and help to protect native plants and wildlife from the harmful effects of introduced plants and animals. Manufactured Feral Pig Baits will be in use.</p> <p>Please observe all signage, barriers and directions from rangers and do not enter closed areas.</p> <p>Please monitor <a href=\"https://parks.qld.gov.au/park-alerts\">park alerts</a> on the department's website for updated information.</p>",
-      "category": "Announcement",
-      "start_date": "2026-11-11",
-      "start_effective_date": "2026-11-10",
-      "end_date": "2026-12-02",
-      "parks": [
-        {
-          "id": "147975",
-          "name": "Conway National Park and Conway Conservation Park",
-          "url": "https://parks.qld.gov.au/parks/conway"
         }
       ]
     },
@@ -2510,24 +2474,6 @@
       ]
     },
     {
-      "title": "Fox Control Program for Mouth of Kolan Conservation Park",
-      "alert_id": "27254",
-      "url": "https://parks.qld.gov.au/park-alerts/27254",
-      "description": "In conjunction with the hatchling season for marine turtles, Queensland Parks and Wildlife Service will be undertaking controlled trapping of the feral fox population within Mouth of Kolan Conservation Park from 23 November to 2 december 2026. All controlled activities are conducted in accordance with the approved pest management plan aimed to reduce impacts on marine turtles from predation by feral animals.",
-      "details": "<p>In conjunction with the hatchling season for marine turtles, Queensland Parks and Wildlife Service will be undertaking controlled trapping of the feral fox population within Mouth of Kolan Conservation Park from 23 November to 2 december 2026. All controlled activities are conducted in accordance with the approved pest management plan aimed to reduce impacts on marine turtles from predation by feral animals.</p> <p>Please observe all signage, barriers and directions from rangers and do not enter closed areas.</p>",
-      "category": "Other",
-      "start_date": "2026-11-20",
-      "start_effective_date": "2026-11-23",
-      "end_date": "2026-12-02",
-      "parks": [
-        {
-          "id": "150252",
-          "name": "Mouth of Kolan River Conservation Park",
-          "url": "https://parks.qld.gov.au/parks/mouth-of-kolan-river"
-        }
-      ]
-    },
-    {
       "title": "Wet season closure: Boodjamulla National Park (Aboriginal Land)",
       "alert_id": "27257",
       "url": "https://parks.qld.gov.au/park-alerts/27257",
@@ -2598,29 +2544,6 @@
           "id": "322931",
           "name": "Carbrook Wetlands Conservation Park 1",
           "url": ""
-        }
-      ]
-    },
-    {
-      "title": "Camping area access restriction due to Kirrama Range Road closure: Blencoe Falls section, Girringun National Park",
-      "alert_id": "27263",
-      "url": "https://parks.qld.gov.au/park-alerts/27263",
-      "description": "Kirrama Range Road will be temporarily closed from Monday 30 November to Wednesday 2 December 2026 (dates inclusive) while the Cassowary Coast Regional Council undertakes roadworks.",
-      "details": "<p>Kirrama Range Road will be temporarily closed from Monday 30 November to Wednesday 2 December 2026 (dates inclusive) while the Cassowary Coast Regional Council undertakes roadworks.</p> <p><strong>The only access to Blencoe Falls camping area and associated walking tracks during this period is via Gunnawarra Road.</strong></p>",
-      "category": "Announcement",
-      "start_date": "2026-11-24",
-      "start_effective_date": "2026-11-30",
-      "end_date": "2026-12-02",
-      "parks": [
-        {
-          "id": "149013",
-          "name": "Blencoe Falls, Girringun National Park",
-          "url": "https://parks.qld.gov.au/parks/blencoe-falls"
-        },
-        {
-          "id": "148123",
-          "name": "Girringun National Park",
-          "url": "https://parks.qld.gov.au/parks/girringun"
         }
       ]
     },
@@ -3048,24 +2971,6 @@
       ]
     },
     {
-      "title": "Bunya Mountains National Park - Dandabah Campground",
-      "alert_id": "27296",
-      "url": "https://parks.qld.gov.au/park-alerts/27296",
-      "description": "Queensland Parks and Wildlife Service (QPWS) will be conducting hazardous tree removal works at Dandabah Campground from 8am 2 December through to 2pm 2 December.",
-      "details": "<p>Queensland Parks and Wildlife Service (QPWS) will be conducting hazardous tree removal works at Dandabah Campground from 8am 2 December through to 2pm 2 December.</p> <p>Dandabah Campground entrance will be partially closed between these hours. We ask that visitors please avoid the area and follow instructions from Rangers.</p>",
-      "category": "Announcement",
-      "start_date": "2026-11-30",
-      "start_effective_date": "2026-12-02",
-      "end_date": "2026-12-02",
-      "parks": [
-        {
-          "id": "149017",
-          "name": "Bunya Mountains National Park",
-          "url": "https://parks.qld.gov.au/parks/bunya-mountains"
-        }
-      ]
-    },
-    {
       "title": "Wet season water safety information: Davies Creek National Park, Dinden National Park and Dinden West Forest Reserve",
       "alert_id": "27297",
       "url": "https://parks.qld.gov.au/park-alerts/27297",
@@ -3264,6 +3169,106 @@
           "id": "148864",
           "name": "Carnarvon Gorge, Carnarvon National Park",
           "url": "https://parks.qld.gov.au/parks/carnarvon-gorge"
+        }
+      ]
+    },
+    {
+      "title": "Planned works for Tewantin National Park/Glider track",
+      "alert_id": "27307",
+      "url": "https://parks.qld.gov.au/park-alerts/27307",
+      "description": "Queensland Parks and Wildlife Service (QPWS) will be conducting a planned maintenance program at Tewantin National Park from 7 December 2026 to 11 December 2026 (weather permitting).",
+      "details": "<p>Queensland Parks and Wildlife Service (QPWS) will be conducting a planned maintenance program at Tewantin National Park from 7 December 2026 to 11 December 2026 (weather permitting).</p> <p>The following areas are closed for the duration of the maintenance</p> <ul> <li>The creek crossing along Glider trail (trail 3).</li> </ul> <p>Facilities will reopen when construction is completed.</p> <p>Please observe all signage, barriers and directions from rangers and do not enter closed areas.</p> <p>Please monitor <a href=\"https://parks.qld.gov.au/park-alerts\">park alerts</a> on the department's website for updated information.</p>",
+      "category": "Park or facility closure",
+      "start_date": "2026-12-03",
+      "start_effective_date": "2026-12-07",
+      "end_date": "2026-12-11",
+      "parks": [
+        {
+          "id": "148107",
+          "name": "Tewantin National Park",
+          "url": "https://parks.qld.gov.au/parks/tewantin"
+        }
+      ]
+    },
+    {
+      "title": "Temporary closure : Mount Archer State Forest, New Zealand Gully",
+      "alert_id": "27308",
+      "url": "https://parks.qld.gov.au/park-alerts/27308",
+      "description": "Queensland Parks and Wildlife Service will be undertaking a feral pig control program within the Mt Archer State Forest, New Zealand Gully section to assist with the protection of native wildlife on the park. This is part of an ongoing, integrated strategy to reduce feral pig numbers.",
+      "details": "<p>Queensland Parks and Wildlife Service will be undertaking a feral pig control program within the Mt Archer State Forest, New Zealand Gully section to assist with the protection of native wildlife on the park. This is part of an ongoing, integrated strategy to reduce feral pig numbers.</p> <p>This feral pig control method has been chosen for its safety in relation to native flora and fauna and other non-target species and to minimise the risk to straying domestic animals.</p> <p>All control activities are conducted in accordance with the pest management plan and help to protect native plants and wildlife from the harmful effects of introduced plants and animals.</p> <p>Please observe all signage, barriers and directions from rangers and do not enter closed areas.</p> <p>Facilities will reopen when conditions are considered safe.</p> <p>Please monitor <a href=\"https://parks.qld.gov.au/park-alerts\">park alerts</a> on the department's website for updated information.</p>",
+      "category": "Park or facility closure",
+      "start_date": "2026-12-03",
+      "start_effective_date": "2026-12-03",
+      "end_date": "2026-12-05",
+      "parks": [
+        {
+          "id": "322341",
+          "name": "Mount Archer State Forest",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "title": "Pest management activities: Oak Hills area, between Burdekin River and Garrawalt Creek, Girringun National Park",
+      "alert_id": "27310",
+      "url": "https://parks.qld.gov.au/park-alerts/27310",
+      "description": "Queensland Parks and Wildlife Service (QPWS) will be conducting pest management activities at Oak Hills area, between Burdekin River and Garrawalt Creek in Girringun National Park from Thursday 3 December 2026 to Wednesday 30 June 2027 (dates inclusive) as part of the conservation management program for the park.",
+      "details": "<p>Queensland Parks and Wildlife Service (QPWS) will be conducting pest management activities at Oak Hills area, between Burdekin River and Garrawalt Creek in Girringun National Park from Thursday 3 December 2026 to Wednesday 30 June 2027 (dates inclusive) as part of the conservation management program for the park.</p> <p>Firearms may be in use during this period.</p> <p>For your safety, stick to designated tracks and formed roads, and observe all signs and directions from rangers.&nbsp;</p> <p>Pest management activities help to protect native plants and wildlife from the harmful effects of animals. These operations help us to conserve the natural and cultural values of the park.</p> <p>Please monitor <a href=\"https://parks.qld.gov.au/park-alerts\">park alerts</a> on the department&#39;s website for updated information.</p> <p>Please observe all signage, barriers and directions from rangers and do not enter closed areas.</p>",
+      "category": "Announcement",
+      "start_date": "2026-12-03",
+      "start_effective_date": "2026-12-04",
+      "end_date": "2027-06-30",
+      "parks": [
+        {
+          "id": "148123",
+          "name": "Girringun National Park",
+          "url": "https://parks.qld.gov.au/parks/girringun"
+        }
+      ]
+    },
+    {
+      "title": "Planned works for Carricks Road at Springbrook",
+      "alert_id": "27311",
+      "url": "https://parks.qld.gov.au/park-alerts/27311",
+      "description": "Queensland Parks and Wildlife Service (QPWS) will be conducting a planned upgrade (i.e. widening) to a portion of Carricks Road at Springbrook (between Springbrook Road and the Settlement Day-use Area entry road) from Wednesday, 9 December to Friday, 18 December 2026, inclusive (weather permitting).",
+      "details": "<p>Queensland Parks and Wildlife Service (QPWS) will be conducting a planned upgrade (i.e. widening) to a portion of Carricks Road at Springbrook (between Springbrook Road and the Settlement Day-use Area entry road) from Wednesday, 9 December to Friday, 18 December 2026, inclusive (weather permitting).</p> <p>The following areas will temporarily have changed conditions for the duration of the upgrade program:</p> <ul> <li><strong>Carricks Road (PARTIAL CLOSURE) - </strong>Between Springbrook Road and the Settlement Day-use Area entry road.&nbsp;&nbsp;Traffic within the construction zone&nbsp;on Carricks Road&nbsp;will be limited to one lane only and will be subject to traffic control management.&nbsp;&nbsp;Vegetation clearing works will be conducted under traffic management.&nbsp; The road upgrade works has been approved by the City of Gold Coast.</li> </ul> <p>&nbsp;</p> <p>For your safety please slow down and observe all directions and signs.</p> <p>Please observe all signage, barriers and directions from rangers and do not enter closed areas.</p> <p>Please visit this park's page on the department's website for alternative nearby park attractions and experiences.</p> <p>Facilities will reopen when construction is completed.</p> <p>Please monitor <a href=\"https://parks.qld.gov.au/park-alerts\">park alerts</a> on the department's website for updated information.</p> <p>Please monitor <a href=\"http://www.qldtraffic.qld.gov.au/\">Queensland Traffic</a> for updated information regarding road and traffic conditions.</p>",
+      "category": "Park or facility closure",
+      "start_date": "2026-12-03",
+      "start_effective_date": "2026-12-09",
+      "end_date": "2026-12-18",
+      "parks": [
+        {
+          "id": "156492",
+          "name": "Gold Coast Hinterland Great Walk",
+          "url": "https://parks.qld.gov.au/parks/great-walks-gold-coast-hinterland"
+        },
+        {
+          "id": "148516",
+          "name": "Springbrook National Park",
+          "url": "https://parks.qld.gov.au/parks/springbrook"
+        }
+      ]
+    },
+    {
+      "title": "Access to Mount Allan fire tower closed",
+      "alert_id": "27312",
+      "url": "https://parks.qld.gov.au/park-alerts/27312",
+      "description": "Maintenance works on communication equipment at the Mount Allan fire tower will be carried out on 5 December and 6 December. Access to the tower will be closed for the duration of the work.",
+      "details": "<p>Maintenance works on communication equipment at the Mount Allan fire tower will be carried out on 5 December and 6 December. Access to the tower will be closed for the duration of the work.</p> <p>Please visit this park's page on the department's website for alternative nearby park attractions and experiences.</p> <p>Please monitor <a href=\"https://parks.qld.gov.au/park-alerts\">park alerts</a> on the department's website for updated information.</p> <p>For further information, please contact <a href=\"https://www.hqplantations.com.au/contact\">HQPlantations</a> at <a href=\"mailto:information@hqplantations.com.au\">information@hqplantations.com.au</a> or phone <a href=\"tel:+61748374100\">+61 7 4837 4100</a>.</p> <p>Please observe all signage, barriers and directions from rangers and do not enter closed areas.</p>",
+      "category": "Park or facility closure",
+      "start_date": "2026-12-03",
+      "start_effective_date": "2026-12-04",
+      "end_date": "2026-12-05",
+      "parks": [
+        {
+          "id": "152865",
+          "name": "Conondale Range Great Walk",
+          "url": "https://parks.qld.gov.au/parks/great-walks-conondale-range"
+        },
+        {
+          "id": "148043",
+          "name": "Conondale National Park",
+          "url": "https://parks.qld.gov.au/parks/conondale"
         }
       ]
     }
