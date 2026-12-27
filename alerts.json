@@ -1,7 +1,7 @@
 {
   "summary": {
-    "alerts_count": 160,
-    "script_run_time": "2026-12-26 15:57:18"
+    "alerts_count": 159,
+    "script_run_time": "2026-12-27 16:42:29"
   },
   "alerts": [
     {
@@ -3085,24 +3085,6 @@
           "id": "148111",
           "name": "Woondum National Park",
           "url": "https://parks.qld.gov.au/parks/woondum"
-        }
-      ]
-    },
-    {
-      "title": "Access to Amamoor State Forest  possible localised flooding",
-      "alert_id": "27375",
-      "url": "https://parks.qld.gov.au/park-alerts/27375",
-      "description": "Motorists are advised to exercise caution at all times when travelling along Amamoor Creek Road due to the potential for localised flooding.",
-      "details": "<p>Motorists are advised to exercise caution at all times when travelling along Amamoor Creek Road due to the potential for localised flooding.</p> <p>Creeks may rise rapidly, becoming impassable, and can recede just as quickly.&nbsp;</p> <p>&nbsp;If its flooded forget it.</p> <p>QPWS Rangers are monitoring the situation.&nbsp;</p> <p>&nbsp;</p> <p>Stay up to date with <a href=\"http://www.bom.gov.au/qld/\">weather forecasts, conditions and warnings</a>.</p> <p>Please monitor <a href=\"http://www.qldtraffic.qld.gov.au/\">Queensland Traffic</a> for updated information regarding road and traffic conditions.</p> <p>Please monitor <a href=\"https://parks.qld.gov.au/park-alerts\">park alerts</a> on the department's website for updated information.</p>",
-      "category": "Announcement",
-      "start_date": "2026-12-22",
-      "start_effective_date": "2026-12-22",
-      "end_date": "2026-12-27",
-      "parks": [
-        {
-          "id": "148275",
-          "name": "Amamoor State Forest",
-          "url": "https://parks.qld.gov.au/parks/amamoor"
         }
       ]
     },
