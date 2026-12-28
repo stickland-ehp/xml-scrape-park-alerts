@@ -1,7 +1,7 @@
 {
   "summary": {
-    "alerts_count": 159,
-    "script_run_time": "2026-12-27 16:42:29"
+    "alerts_count": 158,
+    "script_run_time": "2026-12-28 20:25:19"
   },
   "alerts": [
     {
@@ -1342,9 +1342,9 @@
       "description": "The Urang Creek section of the Northern Road is closed between Bogimbah Mission and Postans Road due to a structural failure of the bridge across Urang Creek.",
       "details": "<p>The Urang Creek section of the Northern Road is closed between Bogimbah Mission and Postans Road due to a structural failure of the bridge across Urang Creek.</p> <p>A detour is in place via Postans Road and Bogimbah Road.</p> <p>The road will reopen when the damage is rectified.</p> <p>For your safety, observe all signage and barriers and do no enter closed areas.</p> <p>Please monitor <a href=\"https://parks.qld.gov.au/park-alerts\">park alerts</a><strong> </strong>on the department&rsquo;s website for updated information.</p> <p>&nbsp;</p> <p><strong>Your safety is our concern, but your responsibility.</strong></p>",
       "category": "Park or facility closure",
-      "start_date": "2026-09-30",
+      "start_date": "2026-12-28",
       "start_effective_date": "2026-09-29",
-      "end_date": "2026-12-29",
+      "end_date": "2027-02-28",
       "parks": [
         {
           "id": "148007",
@@ -2940,24 +2940,6 @@
       ]
     },
     {
-      "title": "Wet weather access Conondale National Park",
-      "alert_id": "27367",
-      "url": "https://parks.qld.gov.au/park-alerts/27367",
-      "description": "As a result of wet weather, Booloumba Creek Road past the camp areas and Funnels Hut Road are closed until declared safe.",
-      "details": "<p>As a result of wet weather, Booloumba Creek Road past the camp areas and Funnels Hut Road are closed until declared safe.</p> <p>QPWS Rangers are monitoring the situation.</p> <p>Please monitor <a href=\"https://parks.qld.gov.au/park-alerts\">park alerts</a> on the department's website for updated information.</p> <p>Please observe all signage, barriers and directions from rangers and do not enter closed areas.</p>",
-      "category": "Park or facility closure",
-      "start_date": "2026-12-24",
-      "start_effective_date": "2026-12-22",
-      "end_date": "2026-12-28",
-      "parks": [
-        {
-          "id": "148043",
-          "name": "Conondale National Park",
-          "url": "https://parks.qld.gov.au/parks/conondale"
-        }
-      ]
-    },
-    {
       "title": "Wet season water safety information: Cardwell Forest Drive and Five Mile Creek day-use area",
       "alert_id": "27368",
       "url": "https://parks.qld.gov.au/park-alerts/27368",
@@ -3049,24 +3031,6 @@
           "id": "149033",
           "name": "Bribie Island National Park and Recreation Area",
           "url": "https://parks.qld.gov.au/parks/bribie-island"
-        }
-      ]
-    },
-    {
-      "title": "Wet weather  Cedar Creek rock pools closed",
-      "alert_id": "27373",
-      "url": "https://parks.qld.gov.au/park-alerts/27373",
-      "description": "As a result of the wet weather, and in accordance with the Cedar Creek track closure policy, access is restricted, and some areas are closed until declared safe.",
-      "details": "<p>As a result of the wet weather, and in accordance with the Cedar Creek track closure policy, access is restricted, and some areas are closed until declared safe.</p> <p>QPWS Rangers are monitoring the situation.</p> <p>Closed areas:</p> <ul> <li>Cedar Creek Falls track to rock pools</li> <li>Cedar Creek rock pools</li> </ul> <p>The walking track and rock pools may also be closed after the rain eases to enable QPWS Rangers time to assess any damage resulting from the rain event.</p> <p>The walking track to the Cedar Creek Falls lookout remains open.</p> <p>Commercial tour operators and other permit or agreement holders are not permitted to enter closed areas.</p> <p>Please observe all signage, barriers and directions from rangers and do not enter closed areas.</p> <p>Facilities will reopen when conditions are considered safe.</p> <p>Please monitor <a href=\"https://parks.qld.gov.au/park-alerts\">park alerts</a> on the department's website for updated information.</p>",
-      "category": "Park or facility closure",
-      "start_date": "2026-12-22",
-      "start_effective_date": "2026-12-22",
-      "end_date": "2026-12-28",
-      "parks": [
-        {
-          "id": "148199",
-          "name": "Tamborine National Park",
-          "url": "https://parks.qld.gov.au/parks/tamborine"
         }
       ]
     },
@@ -3238,6 +3202,29 @@
           "id": "148183",
           "name": "Cooloola Recreation Area, Great Sandy National Park",
           "url": "https://parks.qld.gov.au/parks/cooloola"
+        }
+      ]
+    },
+    {
+      "title": "Temporary closure: no swimming at Josephine Falls, Wooroonooran National Park",
+      "alert_id": "27384",
+      "url": "https://parks.qld.gov.au/park-alerts/27384",
+      "description": "Visitors are advised that Josephine Creek within Josephine Falls section, Wooroonooran National Park is closed until further notice.",
+      "details": "<p>Visitors are advised that Josephine Creek within Josephine Falls section, Wooroonooran National Park is closed until further notice.</p> <p>For your safety, do not enter the water. The creek is closed.</p> <ul> <li>Heavy rain has resulted in fast flowing, high water levels in Josephine Creek.</li> <li>Further rain is expected.</li> <li>Water levels can change rapidly in Josephine Creek.</li> </ul> <p>&nbsp;</p> <p>The walking track and viewing platforms remain open and can still be accessed.</p>",
+      "category": "Other",
+      "start_date": "2026-12-28",
+      "start_effective_date": "2026-12-28",
+      "end_date": "2026-12-29",
+      "parks": [
+        {
+          "id": "148468",
+          "name": "Wooroonooran National Park",
+          "url": "https://parks.qld.gov.au/parks/wooroonooran"
+        },
+        {
+          "id": "154596",
+          "name": "Josephine Falls, Wooroonooran National Park",
+          "url": "https://parks.qld.gov.au/parks/wooroonooran-josephine-falls"
         }
       ]
     }
