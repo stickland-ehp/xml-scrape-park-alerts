@@ -1,7 +1,7 @@
 {
   "summary": {
-    "alerts_count": 151,
-    "script_run_time": "2026-12-30 17:21:53"
+    "alerts_count": 145,
+    "script_run_time": "2026-12-31 17:34:39"
   },
   "alerts": [
     {
@@ -295,29 +295,6 @@
       ]
     },
     {
-      "title": "Severe Weather Damage - Lamington National Park",
-      "alert_id": "25025",
-      "url": "https://parks.qld.gov.au/park-alerts/25025",
-      "description": "As a result of damage from Tropical Cyclone Alfred, some areas in Lamington National Park are closed until declared safe.",
-      "details": "<p>As a result of damage from Tropical Cyclone Alfred, some areas in Lamington National Park are closed until declared safe.</p> <p>QPWS Rangers are managing the situation and have damage assessment and repair activities in progress.</p> <p><strong>CLOSED Areas:</strong></p> <p><em><strong>Binna Burra section</strong></em></p> <ul> <li><strong>Caves track (FULL CLOSURE):</strong>&nbsp; Short term closure during&nbsp;7 - 24 December 2026, inclusive.</li> <li><strong>Illinbah circuit (PARTIAL CLOSURE - Eastern side):</strong>&nbsp; Closed from the first junction on the Gwongoorool track&nbsp;to the Illinbah bush&nbsp;camp. The western side of the Illinbah circuit remains open (access is from the second&nbsp;junction on the Gwongoorool track).&nbsp;&nbsp;Once visitors reach the Illinbah bush camp, please return via the same track.</li> <li><strong>Coomera circuit (PARTIAL CLOSURE):</strong>&nbsp; From the Coomera Falls lookout to the southern junction on&nbsp;the Border track (second turn-off)&nbsp;-&nbsp;The only access to the&nbsp;Coomera Falls lookout is&nbsp;from the northern junction on&nbsp;the Border track (first turn-off)&nbsp;- once visitors reach the Coomera Falls lookout, please return via the same track.</li> </ul> <p><em><strong>Green Mountains section</strong></em></p> <ul> <li><strong>Albert River circuit (PARTIAL CLOSURE):</strong>&nbsp; From the northern junction&nbsp;on&nbsp;the Border track (first&nbsp;turn-off)&nbsp;to Echo Point - The only access to Echo Point is from the southern&nbsp;junction on&nbsp;the Border track (second&nbsp;turn-off).&nbsp; Once visitors reach Echo Point, please return via the same track.</li> </ul> <p><strong>OPEN Areas:</strong></p> <ul> <li>Gold Coast Hinterland Great Walk track.</li> <li>Border track (between Binna Burra and Green Mountains/O&#39;Reilly&#39;s)</li> </ul> <p><em><strong>Binna Burra section</strong></em></p> <ul> <li>Upper Day-use Area and trailhead visitor facilities, including toilets</li> <li>Rainforest circuit</li> <li>Tullawallal circuit</li> <li>Gwongoorool track</li> <li>Daves Creek circuit</li> <li>Lower Bellbird track</li> <li>Wagawn track</li> <li>Araucaria track</li> <li>Mount Hobwee circuit</li> <li>Ship&nbsp;Stern circuit</li> <li>Coomera circuit - Partially open from the northern junction on&nbsp;the Border track (first turn-off) to the Coomera Falls lookout&nbsp;only - once visitors reach the Coomera Falls lookout, please return via the same track.</li> <li>Upper Ballanjui Falls (please return via the same track)</li> <li>Illinbah circuit (western side) - Open&nbsp;from the second junction on the Gwongoorool&nbsp;track&nbsp;to&nbsp;the Illinbah bush camp - Once visitors reach the Illinbah bush camp -&nbsp;please return via the same track. The eastern side will remain temporarily closed until declared safe.</li> </ul> <p><em><strong>Green Mountains section&nbsp;</strong></em></p> <ul> <li>Day-use Area and trailhead visitor facilities, including toilets</li> <li>Rainforest return track</li> <li>Centenary track</li> <li>Morans Falls track&nbsp;</li> <li>Python Rock track&nbsp;</li> <li>Box Forest circuit</li> <li>West Canungra Creek circuit</li> <li>Toolona Creek circuit</li> <li>Albert River circuit - Partially open from the southern&nbsp;junction (second&nbsp;turn-off)&nbsp;to Echo Point only - once you reach Echo Point, please return via the same track)</li> </ul> <p><em><strong>Remote bush camp sites (including on and off track)</strong></em></p> <ul> <li>Mount Bithongabel&nbsp;bush camp&nbsp;(on-track)</li> <li>Echo Point&nbsp;bush camp&nbsp;(on-track)</li> <li>Rat-a-tat&nbsp;remote bush camp&nbsp;(off-track)</li> <li>Stinson&nbsp;remote bush camp&nbsp;(off-track)</li> <li>Point Lookout&nbsp;remote bush camp&nbsp;(off-track)</li> <li>Running Creek&nbsp;remote bush camp&nbsp;(off-track)</li> <li>Lost World - Saddle remote bush camp (off-track)</li> <li>Lost world - Creek&nbsp;remote bush camp&nbsp;(off-track)</li> <li>Illinbah bush camp (on-track)</li> <li>Darlington remote bush camp (off-track)</li> </ul> <p>Please refer to the <a href=\"https://parks.desi.qld.gov.au/__data/assets/pdf_file/0016/162025/lamington-binna-burra-map.pdf\">Binna Burra section map</a> and <a href=\"https://parks.desi.qld.gov.au/__data/assets/pdf_file/0022/160825/lamington-green-mts-map.pdf\">Green Mountains section map</a> for more information on locations.</p> <p>All camping permits for closed areas are suspended for the duration of the closure.</p> <p>Commercial tour operators and other permit or agreement holders are not permitted to enter closed areas.</p> <p>Please observe all signage, barriers and directions from rangers and do not enter closed areas.</p> <p>For your safety please use caution whilst visiting the park.</p> <p>Facilities will reopen when conditions are considered safe.</p> <p>Stay up to date with <a href=\"http://www.bom.gov.au/qld/\">weather forecasts, conditions and warnings</a>.</p> <p>Refunds can be applied for via your online account at <a href=\"https://www.qld.gov.au/camping\">qld.gov.au/camping</a>.</p> <p>Please monitor <a href=\"https://parks.qld.gov.au/park-alerts\">park alerts</a> on the department's website for updated information.</p>",
-      "category": "Park or facility closure",
-      "start_date": "2026-12-07",
-      "start_effective_date": "2025-03-14",
-      "end_date": "2026-12-31",
-      "parks": [
-        {
-          "id": "156492",
-          "name": "Gold Coast Hinterland Great Walk",
-          "url": "https://parks.qld.gov.au/parks/great-walks-gold-coast-hinterland"
-        },
-        {
-          "id": "148271",
-          "name": "Lamington National Park",
-          "url": "https://parks.qld.gov.au/parks/lamington"
-        }
-      ]
-    },
-    {
       "title": "Severe Weather Damage - Tamborine National Park",
       "alert_id": "25064",
       "url": "https://parks.qld.gov.au/park-alerts/25064",
@@ -605,24 +582,6 @@
       ]
     },
     {
-      "title": "Planned works for Stephens Island Camping area",
-      "alert_id": "26125",
-      "url": "https://parks.qld.gov.au/park-alerts/26125",
-      "description": "Queensland Parks and Wildlife Service (QPWS) will be conducting Restoration of Reef Islands work program at Stephens Island within the Barnard Island National Park from 15/02/2026 to 31/12/2026 (weather permitting). The result of this works means one camping node will be closed within these dates.",
-      "details": "<p>Queensland Parks and Wildlife Service (QPWS) will be conducting Restoration of Reef Islands work program at Stephens Island within the Barnard Island National Park from 15/02/2026 to 31/12/2026 (weather permitting). The result of this works means one camping node will be closed within these dates.</p> <p>All permits for the closed camping node are suspended for the duration of the closure. Note there is still one camping node accessible for booking during this period.&nbsp;</p> <p>Please observe all signage, barriers and directions from rangers and do not enter closed areas.</p>",
-      "category": "Park or facility closure",
-      "start_date": "2026-01-20",
-      "start_effective_date": "2026-02-15",
-      "end_date": "2026-12-31",
-      "parks": [
-        {
-          "id": "148900",
-          "name": "Barnard Island Group National Park",
-          "url": "https://parks.qld.gov.au/parks/barnard-island"
-        }
-      ]
-    },
-    {
       "title": "Partial Park closure  Cooloola Wilderness Trail: no pedestrian access across Kin Kin Creek",
       "alert_id": "26138",
       "url": "https://parks.qld.gov.au/park-alerts/26138",
@@ -682,24 +641,6 @@
       ]
     },
     {
-      "title": "South Molle Island jetty closed due to cyclone damage",
-      "alert_id": "26157",
-      "url": "https://parks.qld.gov.au/park-alerts/26157",
-      "description": "Please be advised that the privately owned jetty located at Bauer Bay, South Molle Island, is closed to the public due to damage caused by Cyclone Koji. The jetty owner has advised QPWS that risk and damage assessments are underway and an estimated reopening date will be advised once repair timeframes are known.",
-      "details": "<p>Please be advised that the privately owned jetty located at Bauer Bay, South Molle Island, is closed to the public due to damage caused by Cyclone Koji. The jetty owner has advised QPWS that risk and damage assessments are underway and an estimated reopening date will be advised once repair timeframes are known.</p> <p>In the interim, access to the national park from Bauer Bay is via beach landing only and is tide dependant.</p> <p>Other access points on the island, including Sandy and Paddle Bay remain unchanged.</p> <p>All visitors may continue to use the designated access path from Bauer Bay beach to access the national park recreational trails.&nbsp;</p> <p>Please observe all signage, barriers and directions from rangers or resort personnel and do not enter closed areas.</p> <p>Please monitor <a href=\"https://parks.qld.gov.au/park-alerts\">park alerts</a> on the department's website for updated information.</p>",
-      "category": "Other",
-      "start_date": "2026-07-08",
-      "start_effective_date": "2026-01-30",
-      "end_date": "2026-12-31",
-      "parks": [
-        {
-          "id": "148941",
-          "name": "Molle Islands National Park",
-          "url": "https://parks.qld.gov.au/parks/molle-islands"
-        }
-      ]
-    },
-    {
       "title": "Toilet Facility Closure - Banshee Campground",
       "alert_id": "26161",
       "url": "https://parks.qld.gov.au/park-alerts/26161",
@@ -719,24 +660,6 @@
           "id": "205144",
           "name": "Scenic Rim Trail, Main Range National Park",
           "url": "https://parks.qld.gov.au/parks/scenic-rim-trail"
-        }
-      ]
-    },
-    {
-      "title": "High clearance vehicles recommended for access in Kroombit Tops National Park",
-      "alert_id": "26189",
-      "url": "https://parks.qld.gov.au/park-alerts/26189",
-      "description": "As a result of recent weather events and damage caused to the road network, high clearance vehicles are recommended for access within Kroombit Tops National Park until further notice.",
-      "details": "<p>As a result of recent weather events and damage caused to the road network, high clearance vehicles are recommended for access within Kroombit Tops National Park until further notice.</p> <p>Some washouts, erosion, loose surfaces and rocks are present on the roads and tracks.</p> <p>Assessment are currently being undertaken to progress repairs to the roads.</p> <p>For your safety please proceed with caution along all park access roads.</p> <p>For your safety please slow down and observe all directions and signs.</p> <p>Please monitor <a href=\"https://parks.qld.gov.au/park-alerts\">park alerts</a> on the department's website for updated information.</p>",
-      "category": "Other",
-      "start_date": "2026-10-27",
-      "start_effective_date": "2026-02-10",
-      "end_date": "2026-12-31",
-      "parks": [
-        {
-          "id": "148784",
-          "name": "Kroombit Tops National Park",
-          "url": "https://parks.qld.gov.au/parks/kroombit-tops"
         }
       ]
     },
@@ -852,24 +775,6 @@
           "id": "148892",
           "name": "Apudthama National Park (CYPAL)",
           "url": "https://parks.qld.gov.au/parks/apudthama"
-        }
-      ]
-    },
-    {
-      "title": "Sandy Point, Farnborough Beach pest management control program: 23 April-31 December, 2026",
-      "alert_id": "26442",
-      "url": "https://parks.qld.gov.au/park-alerts/26442",
-      "description": "Queensland Parks and Wildlife Service (QPWS) will be conducting a pest management control program in the Sandy Point section of Byfield National Park from 23 April 2026  31 December 2026 as part of the conservation management program for the park.",
-      "details": "<p>Queensland Parks and Wildlife Service (QPWS) will be conducting a pest management control program in the Sandy Point section of Byfield National Park from 23 April 2026  31 December 2026 as part of the conservation management program for the park.</p> <p>All control activities are conducted in accordance with Byfield National Park Pest Strategy and help to protect native plants and wildlife from harmful effects of introduced plants and animals.</p> <p>Trapping, poisons and firearms may be used during this period.</p> <p>As a result, please stay close to the internal road, walking track and within 10m of the toe of the sand dunes on Farnborough beach.</p> <p>Commercial tour operators and other permit or agreement holders are not permitted to enter closed areas.</p> <p>Please observe all signage, barriers and directions from rangers and do not enter closed areas.</p> <p>Please monitor <a href=\"https://parks.qld.gov.au/park-alerts\">park alerts</a> on the department's website for updated information.</p>",
-      "category": "Announcement",
-      "start_date": "2026-07-03",
-      "start_effective_date": "2026-04-23",
-      "end_date": "2026-12-31",
-      "parks": [
-        {
-          "id": "148223",
-          "name": "Byfield National Park, Conservation Park and State Forest",
-          "url": "https://parks.qld.gov.au/parks/byfield"
         }
       ]
     },
@@ -1214,29 +1119,6 @@
           "id": "149409",
           "name": "Inskip Peninsula Recreation Area",
           "url": "https://parks.qld.gov.au/parks/inskip-peninsula"
-        }
-      ]
-    },
-    {
-      "title": "Thorsborne Trail 2027 permit release",
-      "alert_id": "26972",
-      "url": "https://parks.qld.gov.au/park-alerts/26972",
-      "description": "Permits for the entire 2027 Thorsborne Trail hiking season will be made available on 15 December 2026 at 10am (Queensland time).",
-      "details": "<p>Permits for the entire 2027 Thorsborne Trail hiking season will be made available on 15 December 2026 at 10am (Queensland time).</p> <p>The 2027 hiking season is 1 March &ndash; 31 December. The standard annual seasonal closure period of 1 January &ndash; 28 February will remain in place due to the increased risk of unsafe conditions at this time of year.</p> <p>12 self-sufficient independent hiking permits are available to start the trail each day. Starting with the 2027 season, the refund policy for the Thorsborne Trail is changing; customers must cancel permits more than 14 days before their start date to get a refund (previously this was 2 days). More information on the new refund policy will be made available in the coming months.</p> <p>Some key reminders:</p> <ul> <li>Your permit start and end dates must match the dates you intend to hike. Penalties may apply for &lsquo;ghost bookings&rsquo; where a permit is purchased but not used.</li> <li>Book your vessel transfers as soon as your trail booking is confirmed.</li> <li>If your plans change before your hike, please modify or cancel your permit (see booking page for details). Returning unused spaces back to the booking systems allows other hikers to book them and supports local businesses by utilising the available capacity.</li> </ul> <p>Visit <a href=\"http://www.qld.gov.au/ThorsborneTrailHikingSeasons\">qld.gov.au/ThorsborneTrailHikingSeasons</a> for information and updates about the 2027 season&rsquo;s permit release. This page contains FAQs and information about how to be best prepared for the permit release.</p> <p>Visit the <a href=\"https://book.parks.qld.gov.au/thorsborne-trail-pass#/tours/148080\">Thorsborne Trail booking page</a> to familiarise yourself with the process well before the permit release, as permits for the peak hiking season (May-September) will sell out within an hour of the release. Be prepared with backup dates if you are initially unsuccessful.</p>",
-      "category": "Announcement",
-      "start_date": "2026-09-09",
-      "start_effective_date": "2026-09-09",
-      "end_date": "2026-12-31",
-      "parks": [
-        {
-          "id": "148420",
-          "name": "Hinchinbrook Island National Park",
-          "url": "https://parks.qld.gov.au/parks/hinchinbrook"
-        },
-        {
-          "id": "151379",
-          "name": "Thorsborne Trail, Hinchinbrook Island National Park",
-          "url": "https://parks.qld.gov.au/parks/hinchinbrook-thorsborne"
         }
       ]
     },
@@ -1867,29 +1749,6 @@
       ]
     },
     {
-      "title": "Kgari Great Walk",
-      "alert_id": "27259",
-      "url": "https://parks.qld.gov.au/park-alerts/27259",
-      "description": "Due to the Higher-Risk Weather Season typically experienced on Kgari during the warmer months, seasonal restrictions on forward bookings for the Kgari Great Walk are implemented annually from 1 November to 28 February.",
-      "details": "<p>Due to the Higher-Risk Weather Season typically experienced on Kgari during the warmer months, seasonal restrictions on forward bookings for the Kgari Great Walk are implemented annually from 1 November to 28 February.</p> <p>During this period, the liklihood of bushfires, heatwaves, flooding and tropical cyclones increases. Restricting forward bookings helps minimise the potential impacts on visitors should the walk, or sections of the walk, need to be closed at short notice due to changing weather conditions or other safety concerns.</p> <p>Following an assessment of current conditions some sections of the K&#39;gari Great Walk have been approved to remain open until 31 December 2026.</p> <p>The following sections, hiker camps and feeder tracks remain <strong>closed </strong>under the seasonal closure arrangements:</p> <ul> <li>Hook Point to Central Station (southern section)</li> <li>Jabiru hiker&#39;s camp</li> <li>Boomanjin hiker&#39;s camp</li> <li>Benaroon hiker&#39;s camp</li> <li>Markwell&#39;s feeder track</li> <li>Wanggoolba feeder track</li> <li>Dundonga feeder track</li> <li>Winnum feeder track</li> </ul> <p>QPWS Rangers will continue to monitor and assess conditions, with sections of the walk and associated camping areas progressively reopened when conditions permit. The next review of the K&#39;gari Great Walk&#39;s opening status will be undertaken by <strong>24 December 2026</strong>.</p>",
-      "category": "Other",
-      "start_date": "2026-11-23",
-      "start_effective_date": "2026-12-01",
-      "end_date": "2026-12-31",
-      "parks": [
-        {
-          "id": "148007",
-          "name": "K'gari, Great Sandy National Park",
-          "url": "https://parks.qld.gov.au/parks/kgari-fraser"
-        },
-        {
-          "id": "152843",
-          "name": "K'gari Great Walk",
-          "url": "https://parks.qld.gov.au/parks/great-walks-kgari-fraser"
-        }
-      ]
-    },
-    {
       "title": "Wet season closure: Cape Melville National Park (CYPAL)",
       "alert_id": "27266",
       "url": "https://parks.qld.gov.au/park-alerts/27266",
@@ -2461,24 +2320,6 @@
       ]
     },
     {
-      "title": "Temporary Closure : Warracoota Circuit, Diamantina National Park",
-      "alert_id": "27337",
-      "url": "https://parks.qld.gov.au/park-alerts/27337",
-      "description": "Due to a current bushfire, the Warracoota Circuit is temporarily closed in Diamantina National Park. Bushfire response activities are in progress and QPWS Rangers will continue to manage the situation. The area may also remain closed for a period after the bushfire to ensure the area is safe.",
-      "details": "<p>Due to a current bushfire, the Warracoota Circuit is temporarily closed in Diamantina National Park. Bushfire response activities are in progress and QPWS Rangers will continue to manage the situation. The area may also remain closed for a period after the bushfire to ensure the area is safe.</p> <p>Public safety is the highest consideration in all QPWS fire management activities. To find out more visit the <a href=\"https://parks.desi.qld.gov.au/management/programs/fire-management\">Fire management</a> webpage.</p> <p>Facilities will reopen when conditions are considered safe.</p> <p>Please observe all signage, barriers and directions from rangers and do not enter closed areas.</p> <p>Please monitor <a href=\"https://parks.qld.gov.au/park-alerts\">park alerts</a> on the department's website for updated information.</p> <p>Stay up-to-date with <a href=\"https://www.fire.qld.gov.au/Current-Incidents\">Current bushfire warnings and incidents</a> from Queensland Fire Department (QFD).</p>",
-      "category": "Fire closure or access restriction",
-      "start_date": "2026-12-14",
-      "start_effective_date": "2026-12-14",
-      "end_date": "2026-12-31",
-      "parks": [
-        {
-          "id": "148360",
-          "name": "Diamantina National Park",
-          "url": "https://parks.qld.gov.au/parks/diamantina"
-        }
-      ]
-    },
-    {
       "title": "Temporary partial closure due to ground-based pest control: Undara Volcanic National Park",
       "alert_id": "27340",
       "url": "https://parks.qld.gov.au/park-alerts/27340",
@@ -3044,6 +2885,42 @@
           "id": "148568",
           "name": "Crater Lakes National Park",
           "url": "https://parks.qld.gov.au/parks/crater-lakes"
+        }
+      ]
+    },
+    {
+      "title": "Upper Noosa River Camp site 5 - Closed",
+      "alert_id": "27385",
+      "url": "https://parks.qld.gov.au/park-alerts/27385",
+      "description": "Hazardous tree assessment and removal",
+      "details": "<p>Hazardous tree assessment and removal</p> <p>Due to a large dangerous tree that has been identified at Upper Noosa River Camp Site 5, the camp site will be closed until deemed safe.</p> <p>&nbsp;</p> <p>Please monitor <a href=\"https://parks.qld.gov.au/park-alerts\">park alerts</a> on the department's website for updated information.</p> <p>Please observe all signage, barriers and directions from rangers and do not enter closed areas.</p>",
+      "category": "Park or facility closure",
+      "start_date": "2026-12-30",
+      "start_effective_date": "2026-12-30",
+      "end_date": "2027-01-31",
+      "parks": [
+        {
+          "id": "148183",
+          "name": "Cooloola Recreation Area, Great Sandy National Park",
+          "url": "https://parks.qld.gov.au/parks/cooloola"
+        }
+      ]
+    },
+    {
+      "title": "Cedar Creek Falls Section - Increased Traffic and Congestion.",
+      "alert_id": "27386",
+      "url": "https://parks.qld.gov.au/park-alerts/27386",
+      "description": "The Cedar Creek Falls Section of Tamborine National Park is experiencing high visitor numbers, resulting in increased vehicle traffic and congestion, particularly during peak visitation periods. Visitors are advised to plan ahead, allow additional travel time and be aware that parking is limited. Penalties apply for illegal parking. Please follow all signage and safety directives.",
+      "details": "<p>The Cedar Creek Falls Section of Tamborine National Park is experiencing high visitor numbers, resulting in increased vehicle traffic and congestion, particularly during peak visitation periods. Visitors are advised to plan ahead, allow additional travel time and be aware that parking is limited. Penalties apply for illegal parking. Please follow all signage and safety directives.</p>",
+      "category": "Announcement",
+      "start_date": "2026-12-31",
+      "start_effective_date": "2026-12-30",
+      "end_date": "2027-02-08",
+      "parks": [
+        {
+          "id": "148199",
+          "name": "Tamborine National Park",
+          "url": "https://parks.qld.gov.au/parks/tamborine"
         }
       ]
     }
