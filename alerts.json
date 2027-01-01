@@ -1,7 +1,7 @@
 {
   "summary": {
     "alerts_count": 145,
-    "script_run_time": "2026-12-31 17:34:39"
+    "script_run_time": "2027-01-01 17:48:18"
   },
   "alerts": [
     {
@@ -1273,24 +1273,6 @@
           "id": "327915",
           "name": "Great Barrier Reef Coast Marine Park",
           "url": ""
-        }
-      ]
-    },
-    {
-      "title": "Catfish Activity in Designated Swimming Area",
-      "alert_id": "27059",
-      "url": "https://parks.qld.gov.au/park-alerts/27059",
-      "description": "Native eel-tailed catfish are currently breeding in this area. During the breeding season, male catfish build large circular nests from gravel and pebbles on the lake bed and actively guard their eggs and young. While normally harmless, catfish may nip swimmers who come too close to a nest as part of their natural defensive behaviour. Visitors are encouraged to avoid disturbing visible nests and take care when swimming or wading in shallow water.",
-      "details": "<p>Native eel-tailed catfish are currently breeding in this area. During the breeding season, male catfish build large circular nests from gravel and pebbles on the lake bed and actively guard their eggs and young. While normally harmless, catfish may nip swimmers who come too close to a nest as part of their natural defensive behaviour. Visitors are encouraged to avoid disturbing visible nests and take care when swimming or wading in shallow water.</p> <p>If bitten or injured by a catfish:</p> <ol> <li>Wash the wound thoroughly with clean water.</li> <li>Apply an antiseptic to help reduce the risk of infection.</li> <li>Monitor the injury for signs of infection, including increasing redness, swelling, warmth or discharge.</li> <li>Seek medical attention if the wound is deep, symptoms worsen, or a fin spine injury causes significant pain or swelling.</li> </ol>",
-      "category": "Other",
-      "start_date": "2026-10-07",
-      "start_effective_date": "2026-10-07",
-      "end_date": "2027-01-01",
-      "parks": [
-        {
-          "id": "200319",
-          "name": "Walkabout Creek Discovery Centre",
-          "url": "https://parks.qld.gov.au/parks/walkabout-creek-discovery-centre"
         }
       ]
     },
@@ -2853,24 +2835,6 @@
       ]
     },
     {
-      "title": "Daisy Hill Koala Centre Closure Information",
-      "alert_id": "27381",
-      "url": "https://parks.qld.gov.au/park-alerts/27381",
-      "description": "Christmas Day: CLOSED &lt;br&gt; Boxing Day: Open 10:00 am to 4:00 pm &lt;br&gt; Boxing Day Public Holiday: Open 10:00 am to 4:00 pm&lt;br&gt; New Years Day: Open 10:00 am to 4:00 pm&lt;br&gt;",
-      "details": "<p>Christmas Day: CLOSED &lt;br&gt; Boxing Day: Open 10:00 am to 4:00 pm &lt;br&gt; Boxing Day Public Holiday: Open 10:00 am to 4:00 pm&lt;br&gt; New Years Day: Open 10:00 am to 4:00 pm&lt;br&gt;</p>",
-      "category": "Announcement",
-      "start_date": "2026-12-24",
-      "start_effective_date": "2026-12-25",
-      "end_date": "2027-01-01",
-      "parks": [
-        {
-          "id": "397374",
-          "name": "Daisy Hill Koala Centre",
-          "url": "https://parks.qld.gov.au/parks/daisy-hill-koala-centre"
-        }
-      ]
-    },
-    {
       "title": "Temporary closure: TREAT Rainforest Display Centre, Lake Eacham, Crater Lakes National Park",
       "alert_id": "27382",
       "url": "https://parks.qld.gov.au/park-alerts/27382",
@@ -2921,6 +2885,42 @@
           "id": "148199",
           "name": "Tamborine National Park",
           "url": "https://parks.qld.gov.au/parks/tamborine"
+        }
+      ]
+    },
+    {
+      "title": "Enoggera Reservoir - Temporary Closure to Water-Based Activities",
+      "alert_id": "27387",
+      "url": "https://parks.qld.gov.au/park-alerts/27387",
+      "description": "Enoggera Reservoir is temporarily closed to all water-based activities, including swimming and paddling, due to heavy rain, high inflows into the catchment, and water flowing over the spillway.",
+      "details": "<p>Enoggera Reservoir is temporarily closed to all water-based activities, including swimming and paddling, due to heavy rain, high inflows into the catchment, and water flowing over the spillway.</p> <p>This closure is in place to ensure public safety.</p> <p>Water-based activities will resume once conditions have been assessed and deemed safe.</p> <p>Please follow all safety signage and directions from rangers, and do not enter closed areas.</p> <p>All other facilities within the park remain open.</p>",
+      "category": "Park or facility closure",
+      "start_date": "2027-01-01",
+      "start_effective_date": "2027-01-01",
+      "end_date": "2027-01-06",
+      "parks": [
+        {
+          "id": "200319",
+          "name": "Walkabout Creek Discovery Centre",
+          "url": "https://parks.qld.gov.au/parks/walkabout-creek-discovery-centre"
+        }
+      ]
+    },
+    {
+      "title": "Twin Falls Circuit and Warrie Circuit Closed",
+      "alert_id": "27388",
+      "url": "https://parks.qld.gov.au/park-alerts/27388",
+      "description": "The Twin Falls Circuit and Warrie Circuit is temporarily closed due to an ongoing incident.",
+      "details": "<p>The Twin Falls Circuit and Warrie Circuit is temporarily closed due to an ongoing incident.</p> <p><!--ScriptorStartFragment--></p> <p>The track will remain closed until the incident has been resolved and the area has been assessed as safe for public access.</p> <p>Visitors are advised to avoid the area and follow all closure signage and directions from rangers and do not enter closed areas.</p> <p>Please visit this park's page on the department's website for alternative nearby park attractions and experiences.</p>",
+      "category": "Park or facility closure",
+      "start_date": "2027-01-01",
+      "start_effective_date": "2027-01-01",
+      "end_date": "2027-01-05",
+      "parks": [
+        {
+          "id": "148516",
+          "name": "Springbrook National Park",
+          "url": "https://parks.qld.gov.au/parks/springbrook"
         }
       ]
     }
