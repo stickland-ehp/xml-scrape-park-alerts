@@ -1,7 +1,7 @@
 {
   "summary": {
-    "alerts_count": 145,
-    "script_run_time": "2027-01-01 17:48:18"
+    "alerts_count": 146,
+    "script_run_time": "2027-01-02 16:41:03"
   },
   "alerts": [
     {
@@ -2921,6 +2921,24 @@
           "id": "148516",
           "name": "Springbrook National Park",
           "url": "https://parks.qld.gov.au/parks/springbrook"
+        }
+      ]
+    },
+    {
+      "title": "Jourama Falls Camping , swimming and lookout areas are closed",
+      "alert_id": "27389",
+      "url": "https://parks.qld.gov.au/park-alerts/27389",
+      "description": "Heavy rainfall has caused Waterview Creek to rise and the entry gate has been closed until water levels return to normal.",
+      "details": "<p>Heavy rainfall has caused Waterview Creek to rise and the entry gate has been closed until water levels return to normal.</p>",
+      "category": "Park or facility closure",
+      "start_date": "2027-01-02",
+      "start_effective_date": "2027-01-02",
+      "end_date": "2027-01-04",
+      "parks": [
+        {
+          "id": "148452",
+          "name": "Paluma Range National Park",
+          "url": "https://parks.qld.gov.au/parks/paluma-range"
         }
       ]
     }
